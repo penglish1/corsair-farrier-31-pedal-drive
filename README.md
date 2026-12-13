@@ -15,3 +15,6 @@ Plan:
 * Use a bicycle lower for pedal, chainring and gearshift assembly, allowing some changes in cadence
 * 2:1 belt drive to transfer from the bicycle pieces down to the prop
 * Square section aluminum tube for the final drive leg
+
+Lower Unit Rendering:
+![Lower Unit Rendering](lower-drive-unit.png)
