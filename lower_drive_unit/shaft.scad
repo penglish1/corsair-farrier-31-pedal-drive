@@ -13,7 +13,7 @@ module drive_shaft()
 
     // Short threaded section at the rear (+X) end for washer and nut.
     translate([
-        support_front,
+        support_aft,
         0,
         shaft_height
     ])
