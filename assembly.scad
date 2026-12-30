@@ -12,7 +12,7 @@ use <lower_drive_unit/assembly.scad>;
 
 translate(upper_position)
     rotate(upper_rotation)
-        upper_drive_unit();
+        upper_drive_unit(upper_pulley_center_y);
 
 translate(lower_position)
     rotate(lower_rotation)

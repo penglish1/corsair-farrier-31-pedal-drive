@@ -13,6 +13,14 @@ pedal_center_y=crank_end_y+pedal_width_y/2; crank_angle=45;
 bracket_x_outer=-6; bracket_depth_x=6; bracket_width_y=9.25; bracket_height_z=6;
 bracket_wall=5/25.4; axle_x=-3; axle_z=2; axle_diameter=12/25.4;
 axle_forward_projection=2; axle_aft_projection=24;
+// Upper belt pulley: 2:1 diameter and tooth-count ratio to lower pulley.
+upper_pulley_dia=4.0;
+upper_pulley_width=1.0;
+upper_pulley_teeth=48;
+upper_pulley_tooth_radial=.12;
+upper_pulley_tooth_width=.09;
+upper_pulley_tooth_offset=.07;
+upper_pulley_bore_dia=axle_diameter+.01;
 // Approximate 12x142 HG hub envelope; noncritical dimensions are packaging estimates
 hub_shell_d=2.30; hub_shell_width=2.45; hub_flange_d=2.10;
 hub_flange_t=.12; hub_flange_offset=.90; hub_end_spacing=142/25.4;

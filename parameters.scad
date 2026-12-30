@@ -54,6 +54,11 @@ lower_position = [
 // degrees about Z maps that direction to parent +Y (forward).
 lower_rotation = [0, 0, -90];
 
+// Align the upper pulley with the lower pulley in the same belt plane.
+// The lower pulley is at local X = pulley_center; the parent rotation
+// maps that location to Y = lower_position_y - pulley_center.
+upper_pulley_center_y = lower_position_y - pulley_center;
+
 // ------------------------------------------------------------
 // Derived placement checks
 // ------------------------------------------------------------
