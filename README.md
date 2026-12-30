@@ -16,5 +16,11 @@ Plan:
 * 2:1 belt drive to transfer from the bicycle pieces down to the prop
 * Square section aluminum tube for the final drive leg
 
+Render:
+![Render](drive-unit.png)
+
+Upper Unit Render:
+![Upper Unit Render](upper-drive-unit.png)
+
 Lower Unit Rendering:
-![Lower Unit Rendering](lower-drive-unit.png)
+![Lower Unit Render](lower-drive-unit.png)
