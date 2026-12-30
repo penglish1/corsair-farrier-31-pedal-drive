@@ -28,16 +28,20 @@ upper_rotation = [0, 0, 0];
 //   Z = vertical
 //
 // The aft edge of the upper U-bracket is at Y = -bracket_width_y/2.
-// The lower drive leg is positioned 12 inches aft of that edge.
+// The lower drive leg is positioned 12 inches aft of that edge,
+// then shifted 1.61 inches forward to achieve the requested clearance.
 //
 // The top of the lower vertical support is brought up to the
 // underside tangent of the upper unit's 12 mm stationary axle.
 // The complete lower unit is rotated so its propeller faces parent +Y.
 
 lower_aft_offset_from_bracket = 12;
+lower_forward_adjustment = 1.61;
 
 lower_position_x = axle_x;
-lower_position_y = -bracket_width_y/2 - lower_aft_offset_from_bracket;
+lower_position_y = -bracket_width_y/2
+                   - lower_aft_offset_from_bracket
+                   + lower_forward_adjustment;
 lower_position_z = axle_z - axle_diameter/2 - support_top;
 
 lower_position = [
